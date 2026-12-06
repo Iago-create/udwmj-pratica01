@@ -1,4 +1,4 @@
-# lista-01-udwmj
+# udwmj-pratica01
 
 ## 📝 Descrição
 
